@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/dm0lz-swiss-ephemeris-mcp-server-badge.png)](https://mseep.ai/app/dm0lz-swiss-ephemeris-mcp-server)
+
 # Swiss Ephemeris MCP Server
 
 A Model Context Protocol (MCP) server that provides astronomical calculations using the Swiss Ephemeris library. Calculate planetary positions, houses, chart points, and asteroids for any date and location.
